@@ -1,0 +1,33 @@
+{
+ "n": 3329,
+ "name": "Geometry Shapes Study Coach",
+ "function": "plans a friendly study routine for polygons: sessions, exercises, review and streak goal",
+ "palette": "#60a5fa",
+ "layout": "pilltop",
+ "port": 33290,
+ "defaults": [
+  4.0,
+  22.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  1.47,
+  32.0,
+  22.0,
+  16.0
+ ],
+ "inputs": [
+  "Sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Hours per week",
+  "Exercises per week",
+  "Review minutes/week",
+  "4-week streak goal (sessions)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L104 44 L88 98 H32 L16 44Z\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/></svg>"
+}
